@@ -8,7 +8,7 @@
 set -euo pipefail
 : "${GITHUB_REPO:?set GITHUB_REPO=owner/repo}"
 CLUSTER="${CLUSTER:-railshack}"
-REGION="${REGION:-ap-south-1}"
+REGION="${REGION:-ap-southeast-2}"
 ROLE="${ROLE:-railshack-github-deployer}"
 ACCOUNT=$(aws sts get-caller-identity --query Account --output text)
 # Repositories created after 15 July 2026 use GitHub's immutable subject: repo:<owner>@<owner-id>/<repo>@<repo-id>:...
